@@ -1,64 +1,39 @@
-# 👋 Hi, I'm Jaime Calvente Mieres
+# Hi, I'm Jaime Calvente Mieres 👋
 
-## 🏭 Industrial Automation Engineer
+I'm an automation engineer. I build PLC control systems for manufacturing (TwinCAT, TIA Portal), and software that automates the office side of a business. That means connecting forms, CRM, email, invoices, bookings and quotes, so nothing is retyped, lost or sent twice.
 
-I design and implement intelligent control systems at the intersection of traditional PLCs and modern software engineering.
+### Selected projects
 
-### 💼 What I Do
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Relay**](https://github.com/jaimeCalvente/relay-crm-workflow) | Website enquiries go into the CRM as a matched contact with an owner and a dated follow-up. Staff approve the reply, and retries never create duplicates. | Python · FastAPI · SQLite · HubSpot API |
+| [**Parts Ledger**](https://github.com/jaimeCalvente/parts-ledger) | Reads supplier invoice PDFs, checks every line against the purchase order, holds overcharges and exports approved lines to CSV. | Python · pypdf · SQLite |
+| [**Good Company**](https://github.com/jaimeCalvente/good-company-booking) | Mobile booking with self-service rescheduling, a trainer diary, email reminders and optional Google Calendar sync. | Python · FastAPI · SQLite |
+| [**Fieldwork**](https://github.com/jaimeCalvente/fieldwork) | Quotes from imported supplier prices with a minimum-margin check on every line, plus answers over company documents with verified citations. | React · TypeScript · FastAPI |
 
-**Control Systems Engineer** specializing in:
-- 🏭 **Complex Manufacturing**: Multi-subsystem coordination, state machines, process control
-- 🤖 **Robotics Integration**: Motion control, safety systems, real-time communication
-- 🔧 **Industrial Protocols**: OPC UA, MQTT, EtherCAT, IO-Link
-- 📊 **System Architecture**: SOLID principles applied to PLC design
+Each repository has automated tests, CI and a one-command Docker start.
 
-**Technologies**: TwinCAT 3, TIA Portal, CODESYS, STEP7
+### Industrial automation
 
----
+- **Complex manufacturing:** multi-subsystem coordination, state machines, process control
+- **Robotics integration:** motion control, safety systems, real-time communication
+- **Industrial protocols:** OPC UA, MQTT, EtherCAT, IO-Link, Modbus
+- **PLC architecture:** modular, testable designs in IEC 61131-3 / Structured Text
 
-### 🚀 Current Interests
+I'm also applying language models to engineering and document workflows, for example the cited document answers in Fieldwork.
 
-I'm exploring the intersection of **industrial automation and AI**:
-- 🤖 **Multi-agent systems** for engineering workflows
-- 🔍 **Computer vision** for quality control
-- 📝 **Code generation** and intelligent assistants
-- 🧠 **LLMs applied to industrial domains**
+### Tech stack
 
+**Industrial:** `TwinCAT 3` `TIA Portal` `CODESYS` `STEP 7` `IEC 61131-3` `Structured Text` `OPC UA` `MQTT` `EtherCAT`
 
----
+**Software:** `Python` `FastAPI` `C#` `.NET` `React` `TypeScript` `SQLite` `Docker` `REST APIs` `HubSpot` `Google Calendar`
 
-### 🛠️ Tech Stack
+### Work with me
 
-**Industrial Automation**  
-`TwinCAT` `TIA Portal` `CODESYS` `STEP7` `IEC 61131-3` `Structured Text`
+I take on freelance automation projects:
+- connecting your website, CRM, email and spreadsheets;
+- invoice and document processing;
+- booking and quoting tools;
+- PLC and industrial integration work.
 
-**Communication & Integration**  
-`OPC UA` `MQTT` `EtherCAT` `IO-Link` `Modbus`
-
-**Software Development**  
-`Python` `C#` `.NET` `Git` `Docker`
-
-**Current Learning**  
-`AI Agents` `LLMs` `Model Context Protocol (MCP)` `Multi-Agent Orchestration`
-
----
-
-### 🌟 Featured Projects
-
-
----
-
-### 📊 GitHub Stats
-
-
----
-
-### 🤝 Let's Connect
-
-Interested in **industrial automation**, **PLC architecture**, or **AI for engineering**?
-
-📫 **Reach me**: [LinkedIn](https://www.linkedin.com/in/jaime-calvente-mieres-1ba861253/)
-
----
-
-💡 **"The future of industrial automation is intelligent, modular, and autonomous."**
+Reach me on [LinkedIn](https://www.linkedin.com/in/jaime-calvente-mieres-1ba861253/) or through Upwork.
