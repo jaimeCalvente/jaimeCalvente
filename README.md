@@ -36,4 +36,4 @@ I take on freelance automation projects:
 - booking and quoting tools;
 - PLC and industrial integration work.
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/jaime-calvente-mieres-1ba861253/) or through Upwork.
+Reach me on [LinkedIn](https://www.linkedin.com/in/jaime-calvente-mieres-1ba861253/) or through [Upwork](https://www.upwork.com/freelancers/~01d72a97dbfe68c2f6).
