@@ -9,7 +9,7 @@ I'm an automation engineer. I build PLC control systems for manufacturing (TwinC
 | [**Relay**](https://github.com/jaimeCalvente/relay-crm-workflow) | Website enquiries go into the CRM as a matched contact with an owner and a dated follow-up. Staff approve the reply, and retries never create duplicates. | Python · FastAPI · SQLite · HubSpot API |
 | [**Parts Ledger**](https://github.com/jaimeCalvente/parts-ledger) | Reads supplier invoice PDFs, checks every line against the purchase order, holds overcharges and exports approved lines to CSV. | Python · pypdf · SQLite |
 | [**Good Company**](https://github.com/jaimeCalvente/good-company-booking) | Mobile booking with self-service rescheduling, a trainer diary, email reminders and optional Google Calendar sync. | Python · FastAPI · SQLite |
-| [**Fieldwork**](https://github.com/jaimeCalvente/fieldwork) | Quotes from imported supplier prices with a minimum-margin check on every line, plus answers over company documents with verified citations. | React · TypeScript · FastAPI |
+| [**Fieldwork**](https://github.com/jaimeCalvente/fieldwork) | Quotes from imported supplier prices with a minimum-margin check on every line, plus answers over company documents with verified citations. | React · TypeScript · FastAPI · LangGraph |
 
 Each repository has automated tests, CI and a one-command Docker start.
 
@@ -26,7 +26,11 @@ I'm also applying language models to engineering and document workflows, for exa
 
 **Industrial:** `TwinCAT 3` `TIA Portal` `CODESYS` `STEP 7` `IEC 61131-3` `Structured Text` `OPC UA` `MQTT` `EtherCAT`
 
-**Software:** `Python` `FastAPI` `C#` `.NET` `React` `TypeScript` `SQLite` `Docker` `REST APIs` `HubSpot` `Google Calendar`
+**Software:** `Python` `FastAPI` `C#` `.NET` `React` `TypeScript` `SQLite` `REST APIs` `HubSpot` `Google Calendar`
+
+**AI & automation:** `LangChain` `LangGraph` `Ollama` `n8n`
+
+**DevOps & cloud:** `Docker` `GitHub Actions` `Azure`
 
 ### Work with me
 
